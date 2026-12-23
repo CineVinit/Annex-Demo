@@ -1,0 +1,6 @@
+{
+  "name": "annexian.in — Institutional Web Audit",
+  "description": "Structured editorial audit and competitive dossier for annexian.in (Annex Global School, Hajipur, Vaishali, Bihar), built from public web indexes and CBSE disclosure records.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
